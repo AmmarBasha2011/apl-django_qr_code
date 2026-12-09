@@ -1,20 +1,20 @@
 {
-  "name": "django_qr_code",
-  "package": "django-qr-code",
-  "version": "1.0.0",
-  "title": "مكتبة django_qr_code — مكتبة qr_code للغة APL للغة APL",
-  "description": "مكتبة qr_code للغة APL. كلمات عربية للغة APL تلف حزمة qr_code.",
-  "entry": "django_qr_code_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-qr-code"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_qr_code"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_qr_code"
+ "name": "django_qr_code",
+ "package": "django-qr-code",
+ "version": "1.0.0",
+ "title": "مكتبة django_qr_code للغة APL",
+ "description": "مكتبة qr_code للغة APL. كلمات عربية للغة APL تلف حزمة qr_code.",
+ "entry": "django_qr_code_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-qr-code"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_qr_code"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_qr_code"
 }
